@@ -1,0 +1,22 @@
+{
+    "name": "rcja-soccer",
+    "version": "1.0.0",
+    "description": "RoboCup Junior soccer robot PCB: IR ball sensing, tank drive and compass heading hold",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "irball.ts",
+        "tank.ts",
+        "heading.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
