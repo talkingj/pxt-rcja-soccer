@@ -2,13 +2,13 @@
  * Motor ports on the robot PCB. Port 1 to 4 are the plugs marked J3 to J6.
  */
 enum MotorPort {
-    //% block="motor port 1"
+    //% block="1"
     Port1 = 0,
-    //% block="motor port 2"
+    //% block="2"
     Port2 = 1,
-    //% block="motor port 3"
+    //% block="3"
     Port3 = 2,
-    //% block="motor port 4"
+    //% block="4"
     Port4 = 3
 }
 
@@ -103,7 +103,7 @@ namespace tank {
     /**
      * Which motor port the left and right wheels are plugged into.
      */
-    //% block="left wheel on $left right wheel on $right"
+    //% block="left wheel on port $left right wheel on port $right"
     //% left.defl=MotorPort.Port1 right.defl=MotorPort.Port2
     //% group="Setup" weight=70
     //% advanced=true
@@ -116,7 +116,7 @@ namespace tank {
      * Make a motor spin the other way, if it was wired backwards
      * or is mounted mirrored.
      */
-    //% block="reverse motor $port $reversed"
+    //% block="reverse motor port $port $reversed"
     //% reversed.shadow="toggleOnOff"
     //% group="Setup" weight=60
     //% advanced=true
@@ -142,7 +142,7 @@ namespace tank {
      * Run one motor by itself, for testing which is which.
      * @param speed eg: 300
      */
-    //% block="motor $port speed $speed"
+    //% block="motor port $port speed $speed"
     //% speed.min=-1023 speed.max=1023
     //% group="Testing" weight=40
     //% advanced=true
