@@ -1,15 +1,15 @@
 /**
- * Motor connectors on the robot PCB (two TB6612FNG drivers)
+ * Motor ports on the robot PCB. Port 1 to 4 are the plugs marked J3 to J6.
  */
 enum MotorPort {
-    //% block="J3 (M1 A)"
-    J3 = 0,
-    //% block="J4 (M1 B)"
-    J4 = 1,
-    //% block="J5 (M2 A)"
-    J5 = 2,
-    //% block="J6 (M2 B)"
-    J6 = 3
+    //% block="motor port 1"
+    Port1 = 0,
+    //% block="motor port 2"
+    Port2 = 1,
+    //% block="motor port 3"
+    Port3 = 2,
+    //% block="motor port 4"
+    Port4 = 3
 }
 
 /**
@@ -26,8 +26,8 @@ namespace tank {
     const IN2 = [128, 16, 8, 1]
 
     let address = 56            // 0x38: PCF8574A with A0-A2 to GND
-    let leftPort = MotorPort.J3
-    let rightPort = MotorPort.J4
+    let leftPort = MotorPort.Port1
+    let rightPort = MotorPort.Port2
     let flip = [1, 1, 1, 1]
     let speeds = [0, 0, 0, 0]
     let lastByte = -1           // last byte sent, so unchanged writes are skipped
@@ -101,10 +101,10 @@ namespace tank {
     }
 
     /**
-     * Which connector the left and right wheels are plugged into.
+     * Which motor port the left and right wheels are plugged into.
      */
     //% block="left wheel on $left right wheel on $right"
-    //% left.defl=MotorPort.J3 right.defl=MotorPort.J4
+    //% left.defl=MotorPort.Port1 right.defl=MotorPort.Port2
     //% group="Setup" weight=70
     //% advanced=true
     export function setMotors(left: MotorPort, right: MotorPort): void {
