@@ -87,7 +87,7 @@ the ball, and combining all six gives the direction.
 
 For setting up a robot, and for older students:
 
-* **Motors:** `spin`, `left wheel on motor port 1 right wheel on motor port 2` (which port each wheel
+* **Motors:** `spin`, `left wheel on port 1 right wheel on port 2` (which port each wheel
   uses), `reverse motor` (if a wheel goes backwards), `motor port 1 speed` (test one
   port), `set motor driver I2C address` (56 for PCF8574A, 32 for PCF8574).
 * **IR Ball:** `update IR ball` (one reading for a whole fast loop), `set IR sample time`,
@@ -97,7 +97,7 @@ For setting up a robot, and for older students:
 ## Setting up a new robot
 
 1. Use `motor port 1 speed 300` on its own and check the left wheel goes forward. Do
-   the same for motor port 2. If a wheel goes backwards, add `reverse motor … on`. If the
+   the same for motor port 2. If a wheel goes backwards, add `reverse motor port … on`. If the
    wheels are on other ports, use `left wheel on … right wheel on …`.
 2. Send `ball direction` to *Show data Device* and walk the ball around the robot:
    about 0 in front, 90 on the right, -90 on the left.
